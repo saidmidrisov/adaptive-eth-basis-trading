@@ -6,7 +6,12 @@ Research repository for an ETH spot–perpetual cash-and-carry strategy.
 
 - Абдулхалимов Джамал
 - Идрисов Саид Мохамед
- The study compares a passive matched hedge with three adaptive variants that use funding, basis, and volatility information. This is a historical backtest, not a live trading system or a claim of risk-free arbitrage.
+
+## Project Overview
+
+The study compares a passive matched hedge with three adaptive variants that use funding, basis, and volatility information.
+
+This is a historical backtest, not a live trading system or a claim of risk-free arbitrage.
 
 ## Repository contents
 
