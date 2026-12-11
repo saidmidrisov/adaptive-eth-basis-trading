@@ -1,0 +1,5 @@
+strategy,funding_pnl_usd,price_pnl_usd,gross_pnl_usd,turnover_usd,fees_usd_1bp,net_pnl_usd_1bp,oos_return_pct,annualized_simple_return_pct,annualized_sharpe,max_drawdown_usd,max_drawdown_pct_reference_capital,pnl_volatility
+Passive,93.9503,-0.6367,93.3137,7255.1814,0.7255,92.5882,4.6437,6.8713,2.5989,-13.9435,-0.6993,1.1265
+V1,101.2902,2.9934,104.2836,334007.9987,33.4008,70.8828,3.5551,5.2605,2.0641,-15.3271,-0.7687,1.0859
+V2,99.9631,12.9569,112.92,251067.4363,25.1067,87.8133,4.4042,6.5169,2.6361,-15.3271,-0.7687,1.0533
+V3,97.7509,12.3264,110.0774,257088.961,25.7089,84.3685,4.2314,6.2612,2.5568,-14.7622,-0.7404,1.0434

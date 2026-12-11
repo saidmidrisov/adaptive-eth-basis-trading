@@ -1,0 +1,7 @@
+# Observed in the saved Colab setup; pin exact full environment after final rerun.
+fractal-defi==1.4.0
+pandas==3.1.2
+numpy==2.4.6
+matplotlib
+requests
+scikit-learn>=1.7.2
